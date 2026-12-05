@@ -18,8 +18,8 @@ resource "aeza_service" "server" {
 | Resource type | Products |
 |---|---:|
 | VPS | 133 |
-| HiCPU | 15 |
-| Dedicated | 29 |
+| HiCPU | 10 |
+| Dedicated | 23 |
 | Domains | 220 |
 | Other | 13 |
 
@@ -161,7 +161,7 @@ resource "aeza_service" "server" {
 | `WAWs-4` | `vm6` | half_year, hour, month, quarter_year, year |
 | `WAWs-5` | `vm6` | half_year, hour, month, quarter_year, year |
 
-## HiCPU (15)
+## HiCPU (10)
 
 | Product name | Service handler | Payment terms |
 |---|---|---|
@@ -170,18 +170,13 @@ resource "aeza_service" "server" {
 | `EFH-3` | `vm6` | half_year, hour, month, quarter_year, week, year |
 | `EFH-4` | `vm6` | half_year, hour, month, quarter_year, week, year |
 | `EFH-5` | `vm6` | half_year, hour, month, quarter_year, week, year |
-| `IC14-1` | `vm6` | half_year, hour, month, quarter_year, week, year |
-| `IC14-2` | `vm6` | half_year, hour, month, quarter_year, week, year |
-| `IC14-3` | `vm6` | half_year, hour, month, quarter_year, week, year |
-| `IC14-4` | `vm6` | half_year, hour, month, quarter_year, week, year |
-| `IC14-5` | `vm6` | half_year, hour, month, quarter_year, week, year |
 | `RX32-1` | `vm6` | half_year, hour, month, quarter_year, year |
 | `RX32-2` | `vm6` | half_year, hour, month, quarter_year, year |
 | `RX32-3` | `vm6` | half_year, hour, month, quarter_year, year |
 | `RX32-4` | `vm6` | half_year, hour, month, quarter_year, year |
 | `RX32-5` | `vm6` | half_year, hour, month, quarter_year, year |
 
-## Dedicated (29)
+## Dedicated (23)
 
 | Product name | Service handler | Payment terms |
 |---|---|---|
@@ -191,29 +186,23 @@ resource "aeza_service" "server" {
 | `AMD EPYC 7702P – 512 RAM, 100 Gbps ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
 | `AMD EPYC 7702P – 512 RAM, 100 Gbps ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
 | `AMD EPYC 7702P – 512 RAM, 100 Gbps ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `AMD EPYC 9454P – 256 RAM ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `AMD EPYC 9454P – 256 RAM ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `AMD Ryzen 5 3600 ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `AMD Ryzen 5 3600 ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `AMD Ryzen 7 3700X ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `AMD Ryzen 7 3700X ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
+| `AMD EPYC 9454P – 256 RAM` | `manual` | half_year, month, quarter_year, year |
+| `AMD Ryzen 5 3600` | `manual` | half_year, month, quarter_year, year |
+| `AMD Ryzen 7 3700X` | `manual` | half_year, month, quarter_year, year |
 | `AMD Ryzen 7 7700` | `manual` | month |
 | `AMD Ryzen 9 3900` | `manual` | half_year, month, quarter_year, year |
-| `AMD Ryzen 9 5950X ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `AMD Ryzen 9 5950X ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
+| `AMD Ryzen 9 5950X` | `manual` | half_year, month, quarter_year, year |
 | `AMD Ryzen 9 5950X – 10 Gbps` | `manual` | half_year, month, quarter_year, year |
 | `AMD Ryzen 9 5950X – 100 Gbps` | `manual` | half_year, month, quarter_year, year |
 | `AMD Ryzen 9 7950X` | `manual` | month, year |
 | `i9-10900k` | `manual` | month |
-| `Intel Core i5-13500` | `manual` | half_year, month, quarter_year, year |
-| `Intel Core i7-6700 ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `Intel Core i7-6700 ⚠ ambiguous` | `manual` | half_year, month, quarter_year, year |
-| `Intel Core i7-8700` | `manual` | half_year, month, quarter_year, year |
+| `Intel Core i7-6700` | `manual` | half_year, month, quarter_year, year |
 | `Intel Core i9-9900K` | `manual` | half_year, month, quarter_year, year |
 | `Intel Xeon E5-2650 – 10 Gbps` | `manual` | half_year, month, quarter_year, year |
 | `Intel Xeon E5-2650 – 20 Gbps` | `manual` | half_year, month, quarter_year, year |
-| `Intel Xeon W-2295` | `manual` | half_year, month, quarter_year, year |
 | `Ryzen 7 7700 2X RAM` | `manual` | month |
+| `Ryzen 9 9700X` | `manual` | month |
+| `Ryzen 9 9700X 2X RAM` | `manual` | month |
 
 ## Domains (220)
 
