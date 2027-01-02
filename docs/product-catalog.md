@@ -21,7 +21,7 @@ resource "aeza_service" "server" {
 | HiCPU | 10 |
 | Dedicated | 23 |
 | Domains | 220 |
-| Other | 13 |
+| Other | 12 |
 
 ## VPS (133)
 
@@ -429,7 +429,7 @@ resource "aeza_service" "server" {
 | `xyz` | `feru` | year |
 | `zone` | `feru` | year |
 
-## Other (13)
+## Other (12)
 
 | Product name | Type | Service handler | Payment terms |
 |---|---|---|---|
@@ -438,7 +438,6 @@ resource "aeza_service" "server" {
 | `Large` | `vpn` | `vpn` | half_year, month, quarter_year, year |
 | `Lite` | `soft` | `ispmgr` | month |
 | `Medium` | `vpn` | `vpn` | half_year, month, quarter_year, year |
-| `NAS-1` | `storage` | `vm6` | hour, month |
 | `NAS-12` | `storage` | `vm6` | half_year, hour, month, quarter_year, year |
 | `NAS-16` | `storage` | `vm6` | half_year, hour, month, quarter_year, year |
 | `NAS-2` | `storage` | `vm6` | half_year, hour, month, quarter_year, year |
